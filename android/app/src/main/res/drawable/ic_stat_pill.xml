@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status-bar icon for reminders (white silhouette of a capsule). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="#FFFFFF">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M4.22,11.29l7.07,-7.07c2.04,-2.04 5.35,-2.04 7.39,0c2.04,2.04 2.04,5.35 0,7.39l-7.07,7.07c-2.04,2.04 -5.35,2.04 -7.39,0C2.18,16.64 2.18,13.33 4.22,11.29zM5.64,12.71c-1.26,1.26 -1.26,3.3 0,4.56c1.26,1.26 3.3,1.26 4.56,0l3.18,-3.18l-4.56,-4.56L5.64,12.71z" />
+</vector>
