@@ -1,0 +1,32 @@
+name: medicine_reminder
+description: A simple, offline medicine reminder designed for elderly users.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Local storage
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  shared_preferences: ^2.2.3
+  # Reminders. Pinned to the 18.x line on purpose: the code uses the 18.x
+  # zonedSchedule() signature. Upgrade only together with notification_service.dart.
+  flutter_local_notifications: ^18.0.1
+  timezone: '>=0.9.4 <0.11.0'
+  # Reads the device's IANA time zone name (e.g. "Asia/Kolkata") so that
+  # reminders are scheduled in local time. The code supports 3.x - 5.x.
+  flutter_timezone: '>=3.0.1 <6.0.0'
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  # Lets the database tests run on a desktop machine (no phone needed).
+  sqflite_common_ffi: ^2.3.3
+
+flutter:
+  uses-material-design: true
