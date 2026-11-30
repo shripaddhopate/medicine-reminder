@@ -56,7 +56,6 @@ class ProgressCard extends StatelessWidget {
               backgroundColor: AppColors.upcomingBg,
               color: AppColors.taken,
               semanticsLabel: 'Today\'s progress',
-              semanticsValue: '${progress.taken} of ${progress.total} taken',
             ),
           ),
           const SizedBox(height: 16),
